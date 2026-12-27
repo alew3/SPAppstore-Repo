@@ -71,15 +71,27 @@
     {
       "id": "0x000000DB",
       "name": "CarPlay Full",
-      "version": "0.1.0",
-      "versionCode": 1,
-      "summary": "One tap to CarPlay in full view, and live in the tile on the home screen. Not yet tried in a car. Uninstall Lysview first.",
+      "version": "0.1.1",
+      "versionCode": 2,
+      "summary": "One tap to CarPlay in full view, and live in the tile on the home screen. Uninstall Lysview first.",
       "author": "nis057489",
-      "url": "packages/0x000000DB-0.1.0.zip",
-      "size": 65327,
-      "sha256": "f74087c4afe7b5a45759a0af423bdb33bd66e034369aee633ebd93516f5ddbff",
+      "url": "packages/0x000000DB-0.1.1.zip",
+      "size": 65366,
+      "sha256": "fb92dbd77bb9e094f0a74fe9dae8c65e4fd71b59875e79c0f5e4619158bd5703",
       "ihu": [
         "3.2"
+      ],
+      "versions": [
+        {
+          "version": "0.1.0",
+          "versionCode": 1,
+          "url": "packages/0x000000DB-0.1.0.zip",
+          "size": 65327,
+          "sha256": "f74087c4afe7b5a45759a0af423bdb33bd66e034369aee633ebd93516f5ddbff",
+          "ihu": [
+            "3.2"
+          ]
+        }
       ]
     },
     {
