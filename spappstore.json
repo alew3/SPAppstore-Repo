@@ -148,16 +148,29 @@
     {
       "id": "0x000000F3",
       "name": "CarPlay Full alew3",
-      "version": "0.6.4-test1",
-      "versionCode": 1,
-      "summary": "alew3's testing version of CarPlay Full 0.6.4-beta. Only one CarPlay app can run at a time, so close the other one first.",
+      "version": "0.6.6-test2",
+      "versionCode": 2,
+      "summary": "alew3's testing version of CarPlay Full 0.6.6, with twelve bug fixes that have not run in a car yet. Only one CarPlay app can run at a time, so close the other one first.",
       "author": "alew3, from CarPlay Full by nis057489",
-      "url": "packages/0x000000F3-0.6.4-test1.zip",
-      "size": 436414,
-      "sha256": "58a82b1ca2219b39b1e72f832cac9e0d0884b4fe5f40b981d6b8fcfeaca36386",
+      "url": "packages/0x000000F3-0.6.6-test2.zip",
+      "size": 444198,
+      "sha256": "1eccd2bee2593a5452b9da48dec32285e23849162aae1e1cbebc80ac849adedd",
       "ihu": [
         "3.0",
         "3.2"
+      ],
+      "versions": [
+        {
+          "version": "0.6.4-test1",
+          "versionCode": 1,
+          "url": "packages/0x000000F3-0.6.4-test1.zip",
+          "size": 436414,
+          "sha256": "58a82b1ca2219b39b1e72f832cac9e0d0884b4fe5f40b981d6b8fcfeaca36386",
+          "ihu": [
+            "3.0",
+            "3.2"
+          ]
+        }
       ]
     },
     {
