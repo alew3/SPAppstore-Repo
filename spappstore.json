@@ -148,18 +148,29 @@
     {
       "id": "0x000000F3",
       "name": "CarPlay Full alew3",
-      "version": "0.6.7-test7",
-      "versionCode": 7,
-      "summary": "alew3's testing version of CarPlay Full 0.6.7. New: with this app closed, the car's own CarPlay works after plugging in; no gap with a wireless adapter. Leave the map on.",
+      "version": "0.6.7-test8",
+      "versionCode": 8,
+      "summary": "Testing version of alew3. New: a wireless adapter no longer opens the car's own CarPlay when this app is closed, and the app always goes to full view when it is opened.",
       "author": "alew3, from CarPlay Full by nis057489",
-      "url": "packages/0x000000F3-0.6.7-test7.zip",
-      "size": 455982,
-      "sha256": "1a70da31cea5904ffddc0a4c6a621e0edb6bff1c205ae0cdec1cda68f7179894",
+      "url": "packages/0x000000F3-0.6.7-test8.zip",
+      "size": 457850,
+      "sha256": "ad6f8c6be9cf1f9af3f359335494031a7932723d9bc03255ec29b9fc5c27ef98",
       "ihu": [
         "3.0",
         "3.2"
       ],
       "versions": [
+        {
+          "version": "0.6.7-test7",
+          "versionCode": 7,
+          "url": "packages/0x000000F3-0.6.7-test7.zip",
+          "size": 455982,
+          "sha256": "1a70da31cea5904ffddc0a4c6a621e0edb6bff1c205ae0cdec1cda68f7179894",
+          "ihu": [
+            "3.0",
+            "3.2"
+          ]
+        },
         {
           "version": "0.6.7-test6",
           "versionCode": 6,
