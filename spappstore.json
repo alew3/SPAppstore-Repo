@@ -148,18 +148,29 @@
     {
       "id": "0x000000F3",
       "name": "CarPlay Full alew3",
-      "version": "0.6.7-test4",
-      "versionCode": 4,
-      "summary": "alew3's testing version of CarPlay Full 0.6.7. New: fixes for the full size after the car's own CarPlay, and for wireless adapters. Unplug once after each change. Close other CarPlay apps first.",
+      "version": "0.6.7-test5",
+      "versionCode": 5,
+      "summary": "alew3's testing version of CarPlay Full 0.6.7. New: also right if the iPhone or the adapter is plugged in after the app was opened. Unplug once after each change. Close other CarPlay apps first.",
       "author": "alew3, from CarPlay Full by nis057489",
-      "url": "packages/0x000000F3-0.6.7-test4.zip",
-      "size": 452745,
-      "sha256": "2d4c974cb00b2b3b34386c9b84fc8e736885de3d758d3d809efb1710bf222b3f",
+      "url": "packages/0x000000F3-0.6.7-test5.zip",
+      "size": 452846,
+      "sha256": "b040cf56273f1fe20e6f30389003567e3a008e592d4a473d5cce02d70742b312",
       "ihu": [
         "3.0",
         "3.2"
       ],
       "versions": [
+        {
+          "version": "0.6.7-test4",
+          "versionCode": 4,
+          "url": "packages/0x000000F3-0.6.7-test4.zip",
+          "size": 452745,
+          "sha256": "2d4c974cb00b2b3b34386c9b84fc8e736885de3d758d3d809efb1710bf222b3f",
+          "ihu": [
+            "3.0",
+            "3.2"
+          ]
+        },
         {
           "version": "0.6.6-test3",
           "versionCode": 3,
