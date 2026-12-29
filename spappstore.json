@@ -148,18 +148,29 @@
     {
       "id": "0x000000F3",
       "name": "CarPlay Full alew3",
-      "version": "0.6.7-test6",
-      "versionCode": 6,
-      "summary": "alew3's testing version of CarPlay Full 0.6.7. New: a wireless adapter stays in this app, the map comes after a cold start, back to full view after a message. Turn the map on again once.",
+      "version": "0.6.7-test7",
+      "versionCode": 7,
+      "summary": "alew3's testing version of CarPlay Full 0.6.7. New: with this app closed, the car's own CarPlay works after plugging in; no gap with a wireless adapter. Leave the map on.",
       "author": "alew3, from CarPlay Full by nis057489",
-      "url": "packages/0x000000F3-0.6.7-test6.zip",
-      "size": 455160,
-      "sha256": "5d4b4298d0c68c04ca02e2767537ef4b9f249263b5de0ccba0b23cac44416e89",
+      "url": "packages/0x000000F3-0.6.7-test7.zip",
+      "size": 455982,
+      "sha256": "1a70da31cea5904ffddc0a4c6a621e0edb6bff1c205ae0cdec1cda68f7179894",
       "ihu": [
         "3.0",
         "3.2"
       ],
       "versions": [
+        {
+          "version": "0.6.7-test6",
+          "versionCode": 6,
+          "url": "packages/0x000000F3-0.6.7-test6.zip",
+          "size": 455160,
+          "sha256": "5d4b4298d0c68c04ca02e2767537ef4b9f249263b5de0ccba0b23cac44416e89",
+          "ihu": [
+            "3.0",
+            "3.2"
+          ]
+        },
         {
           "version": "0.6.7-test5",
           "versionCode": 5,
