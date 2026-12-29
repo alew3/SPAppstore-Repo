@@ -148,18 +148,29 @@
     {
       "id": "0x000000F3",
       "name": "CarPlay Full alew3",
-      "version": "0.6.7-test8",
-      "versionCode": 8,
-      "summary": "Testing version of alew3. New: a wireless adapter no longer opens the car's own CarPlay when this app is closed, and the app always goes to full view when it is opened.",
+      "version": "0.6.8-test9",
+      "versionCode": 9,
+      "summary": "Testing version of alew3, now on 0.6.8. New: full view also comes back by itself after the reversing camera when nothing is plugged in.",
       "author": "alew3, from CarPlay Full by nis057489",
-      "url": "packages/0x000000F3-0.6.7-test8.zip",
-      "size": 457850,
-      "sha256": "ad6f8c6be9cf1f9af3f359335494031a7932723d9bc03255ec29b9fc5c27ef98",
+      "url": "packages/0x000000F3-0.6.8-test9.zip",
+      "size": 467700,
+      "sha256": "63c2caed1018369eade01ba20078468803aa703f4410d224207b1f4f471b6c55",
       "ihu": [
         "3.0",
         "3.2"
       ],
       "versions": [
+        {
+          "version": "0.6.7-test8",
+          "versionCode": 8,
+          "url": "packages/0x000000F3-0.6.7-test8.zip",
+          "size": 457850,
+          "sha256": "ad6f8c6be9cf1f9af3f359335494031a7932723d9bc03255ec29b9fc5c27ef98",
+          "ihu": [
+            "3.0",
+            "3.2"
+          ]
+        },
         {
           "version": "0.6.7-test7",
           "versionCode": 7,
