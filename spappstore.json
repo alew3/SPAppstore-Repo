@@ -148,18 +148,29 @@
     {
       "id": "0x000000F3",
       "name": "CarPlay Full alew3",
-      "version": "0.6.8-test9",
-      "versionCode": 9,
-      "summary": "Testing version of alew3, now on 0.6.8. New: full view also comes back by itself after the reversing camera when nothing is plugged in.",
+      "version": "0.6.8-test10",
+      "versionCode": 10,
+      "summary": "Testing version of alew3, now on 0.6.8. New: a first test of zooming a map with two fingers, for an IHU 3.2. It is off until you turn it on.",
       "author": "alew3, from CarPlay Full by nis057489",
-      "url": "packages/0x000000F3-0.6.8-test9.zip",
-      "size": 467700,
-      "sha256": "63c2caed1018369eade01ba20078468803aa703f4410d224207b1f4f471b6c55",
+      "url": "packages/0x000000F3-0.6.8-test10.zip",
+      "size": 476557,
+      "sha256": "c13a0290705be1a03b3cbc429f366ee77ec718ea32d80b1664c2b21137305e37",
       "ihu": [
         "3.0",
         "3.2"
       ],
       "versions": [
+        {
+          "version": "0.6.8-test9",
+          "versionCode": 9,
+          "url": "packages/0x000000F3-0.6.8-test9.zip",
+          "size": 467700,
+          "sha256": "63c2caed1018369eade01ba20078468803aa703f4410d224207b1f4f471b6c55",
+          "ihu": [
+            "3.0",
+            "3.2"
+          ]
+        },
         {
           "version": "0.6.7-test8",
           "versionCode": 8,
