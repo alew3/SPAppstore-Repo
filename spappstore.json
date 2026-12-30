@@ -148,18 +148,29 @@
     {
       "id": "0x000000F3",
       "name": "CarPlay Full alew3",
-      "version": "0.6.8-test11",
-      "versionCode": 11,
-      "summary": "Testing version of alew3, on 0.6.8. Zoom a map with two fingers (IHU 3.2): one switch for cable and adapters. New: a map should keep turning the right way; smoother with adapters.",
+      "version": "0.6.8-test12",
+      "versionCode": 12,
+      "summary": "Testing version of alew3, on 0.6.8. Zoom a map with two fingers (IHU 3.2). New: meant to stop wrong turns, and the map moving on after you let go. Not tried in a car yet.",
       "author": "alew3, from CarPlay Full by nis057489",
-      "url": "packages/0x000000F3-0.6.8-test11.zip",
-      "size": 478062,
-      "sha256": "8c17c60e55fdd8849b333f0db4e56963a46358bca55e90fe6b2da6473da1ee8a",
+      "url": "packages/0x000000F3-0.6.8-test12.zip",
+      "size": 481225,
+      "sha256": "0230f2c8bd6363ea7ef79ee05fa5c61318890bc18497886e267d659b1edfb095",
       "ihu": [
         "3.0",
         "3.2"
       ],
       "versions": [
+        {
+          "version": "0.6.8-test11",
+          "versionCode": 11,
+          "url": "packages/0x000000F3-0.6.8-test11.zip",
+          "size": 478062,
+          "sha256": "8c17c60e55fdd8849b333f0db4e56963a46358bca55e90fe6b2da6473da1ee8a",
+          "ihu": [
+            "3.0",
+            "3.2"
+          ]
+        },
         {
           "version": "0.6.8-test10",
           "versionCode": 10,
