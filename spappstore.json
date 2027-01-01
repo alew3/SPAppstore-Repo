@@ -148,18 +148,29 @@
     {
       "id": "0x000000F3",
       "name": "CarPlay Full alew3",
-      "version": "0.8.5-test14",
-      "versionCode": 14,
-      "summary": "The newest CarPlay Full, 0.8.5. New: change between this app and the car's own CarPlay, and a wireless adapter no longer closes the app. A test, not tried in a car yet.",
+      "version": "0.8.5-test15",
+      "versionCode": 15,
+      "summary": "CarPlay Full 0.8.5 with alew3's fixes. New: the map on the driver display stays when a wireless adapter takes the screen again. That part was not tried in a car yet.",
       "author": "alew3, from CarPlay Full by nis057489",
-      "url": "packages/0x000000F3-0.8.5-test14.zip",
-      "size": 474939,
-      "sha256": "fb8f34ef4c909659bacd8f4d9c75654660c0c62263171a150ce81c53fe839361",
+      "url": "packages/0x000000F3-0.8.5-test15.zip",
+      "size": 474946,
+      "sha256": "ccc7b894ce65e371f5d57dc2b0ecc21c07ac277f1351eae51639d5cf6dfb22fd",
       "ihu": [
         "3.0",
         "3.2"
       ],
       "versions": [
+        {
+          "version": "0.8.5-test14",
+          "versionCode": 14,
+          "url": "packages/0x000000F3-0.8.5-test14.zip",
+          "size": 474939,
+          "sha256": "fb8f34ef4c909659bacd8f4d9c75654660c0c62263171a150ce81c53fe839361",
+          "ihu": [
+            "3.0",
+            "3.2"
+          ]
+        },
         {
           "version": "0.6.8-test13",
           "versionCode": 13,
@@ -276,17 +287,6 @@
           "url": "packages/0x000000F3-0.6.6-test3.zip",
           "size": 444942,
           "sha256": "8e63e81f72081c4d96ff4cfc12779f656200782a362c646f7ef005f8aee85f34",
-          "ihu": [
-            "3.0",
-            "3.2"
-          ]
-        },
-        {
-          "version": "0.6.6-test2",
-          "versionCode": 2,
-          "url": "packages/0x000000F3-0.6.6-test2.zip",
-          "size": 444198,
-          "sha256": "1eccd2bee2593a5452b9da48dec32285e23849162aae1e1cbebc80ac849adedd",
           "ihu": [
             "3.0",
             "3.2"
